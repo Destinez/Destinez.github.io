@@ -3,10 +3,10 @@ export function SystemIllustration() {
     <div
       className="system-illustration"
       role="img"
-      aria-label="An architectural illustration connecting interface, logic, and data layers: built with intention, from the surface to the system."
+      aria-label="A diagram showing the three parts of a full-stack application: interface, logic, and data."
     >
       <div className="illustration-top">
-        <span className="mono">THE FULL PICTURE</span>
+        <span className="mono">HOW I WORK</span>
         <span className="illustration-cross">+</span>
       </div>
       <svg
@@ -134,8 +134,8 @@ export function SystemIllustration() {
       </svg>
       <div className="illustration-bottom">
         <div>
-          <span className="illustration-title">Built with intention.</span>
-          <p>From the surface to the system.</p>
+          <span className="illustration-title">Frontend to backend.</span>
+          <p>I work on both sides.</p>
         </div>
         <span className="illustration-seal" aria-hidden="true">
           ↗

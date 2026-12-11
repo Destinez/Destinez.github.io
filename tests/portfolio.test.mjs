@@ -19,6 +19,10 @@ const { career, publicWork } = await server.ssrLoadModule(
 );
 const markup = renderToStaticMarkup(createElement(App));
 
+test("public copy does not contain long dashes", () => {
+  assert.doesNotMatch(markup.replace(/<[^>]*>/g, ""), /[—–]/);
+});
+
 test("production experience precedes personal projects and includes the complete career", () => {
   assert.ok(
     markup.indexOf('id="experience"') < markup.indexOf('id="projects"'),
@@ -58,7 +62,7 @@ test("production experience precedes personal projects and includes the complete
 
 test("public work is explicitly separated from production and links to code, not unverified demos", () => {
   const projectMarkup = markup.split('id="projects"')[1].split('id="about"')[0];
-  assert.ok(projectMarkup.includes("not finished commercial products"));
+  assert.ok(projectMarkup.includes("not finished products"));
   assert.equal(
     (projectMarkup.match(/class="project-card"/g) ?? []).length,
     publicWork.length,

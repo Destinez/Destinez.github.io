@@ -5,15 +5,15 @@ import { experience, projects } from "./content";
 const roleDetails: Record<string, { summary: string[]; tools: string[] }> = {
   freelance: {
     summary: [
-      "Built and deployed APEL’s fintech backend and admin dashboard, from APIs and data models to user and transaction management.",
-      "Developed digital forms and multi-step data collection for the Edo State Ministry of Health. Own delivery from requirements to deployment across client projects.",
+      "Built APEL’s API and admin dashboard to manage users and transactions. Designed the data model and deployed both.",
+      "Built forms software for the Edo State Ministry of Health so facilities could collect information through multi-step forms.",
     ],
     tools: ["Backend & APIs", "Admin systems", "End-to-end delivery"],
   },
   africanstreams: {
     summary: [
-      "Built the movie streaming engine from scratch: authentication, content delivery, and billing microservices behind a GraphQL API.",
-      "Delivered React interfaces alongside the Node/Express backend. Set up CDN and transcoding pipelines and improved playback on slower connections.",
+      "Built the streaming backend from scratch, including sign-in, content delivery, billing, and a GraphQL API.",
+      "Worked on the React frontend and Node/Express backend. Set up media transcoding and CDN delivery to improve playback on slower connections.",
     ],
     tools: ["React", "Node.js", "GraphQL", "CDN & transcoding"],
   },
@@ -26,8 +26,8 @@ const roleDetails: Record<string, { summary: string[]; tools: string[] }> = {
   },
   npa: {
     summary: [
-      "Delivered METPRO, a staff appraisal system deployed across all four NPA ports, replacing manual paper-based reviews.",
-      "Built configurable KPI formulas, automatic scoring, and self-assessment → manager review → final approval, with consistent validation across port instances.",
+      "Built METPRO, the staff appraisal system used across all four NPA ports instead of paper reviews.",
+      "Added custom KPI formulas and automatic scoring. Reviews move from the employee to their manager, then to final approval.",
     ],
     tools: ["Node.js", "Express", "React", "Relational data"],
   },
@@ -52,19 +52,19 @@ export const career = experience.map((role) => ({
 
 export const capabilities = [
   {
-    title: "Interfaces that make sense",
+    title: "Frontend",
     items: "React · Next.js · TypeScript · Tailwind CSS",
   },
   {
-    title: "Systems that do the work",
+    title: "Backend",
     items: "Node.js · Nest.js · Express · Laravel · GraphQL",
   },
   {
-    title: "Data with a solid foundation",
+    title: "Databases",
     items: "PostgreSQL · MySQL · MongoDB · Drizzle ORM",
   },
   {
-    title: "From local to live",
+    title: "Deployment & testing",
     items: "Docker · AWS · GitHub Actions · Linux · Playwright",
   },
 ];
@@ -76,8 +76,8 @@ const selectedWork = [
     name: "Veil",
     category: "PRIVACY / WEB3",
     summary:
-      "Split expenses without exposing the balances. A full-stack exploration of encrypted on-chain amounts, wallet authentication, and confidential repayments.",
-    caveat: "Sepolia testnet project · no public live demo",
+      "A bill-splitting app that keeps amounts encrypted. I built the React frontend, API, and smart contracts, with wallet sign-in and repayments on Sepolia.",
+    caveat: "Runs on the Sepolia test network. No live demo.",
     tools: ["React", "Hono", "PostgreSQL", "FHEVM"],
   },
   {
@@ -86,8 +86,8 @@ const selectedWork = [
     name: "FPL Deadline Brief",
     category: "API / APPLIED AI",
     summary:
-      "Fantasy football advice grounded in data. Deterministic transfer and captain-selection engines, with Claude turning the results into a readable briefing.",
-    caveat: "API project · no hosted demo linked",
+      "An API that takes a Fantasy Premier League team and suggests transfers and captains. Rules choose the picks; Claude writes them up, with a fallback if it’s unavailable.",
+    caveat: "API project. No hosted demo.",
     tools: ["TypeScript", "Express", "Claude", "Docker"],
   },
   {
@@ -96,8 +96,8 @@ const selectedWork = [
     name: "Resonance",
     category: "CREATIVE ENGINEERING",
     summary:
-      "Generative art meets full-stack engineering. A React campaign site, a Node/Postgres registration API, and a deterministic artwork generator in one monorepo.",
-    caveat: "Exploration · trailer is still in progress",
+      "A generative-art project with a React site, a registration API, and an artwork generator that reproduces the same image from the same inputs.",
+    caveat: "Still an exploration. The trailer is unfinished.",
     tools: ["React", "WebGL", "Node.js", "PostgreSQL"],
   },
 ];

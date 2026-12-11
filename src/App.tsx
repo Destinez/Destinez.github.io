@@ -116,37 +116,35 @@ function Hero() {
             <span className="status-dot" /> Senior full-stack engineer
           </p>
           <h1 id="hero-heading">
-            Good systems.
-            <br />
-            Built to <em>last.</em>
+            Hi, I’m Obaro.
+            <br />I <em>build software.</em>
           </h1>
           <p className="hero-intro">
-            I’m Obaro. I turn complex problems into software people can depend
-            on.
+            Full-stack engineer in Lagos, with eight years building for teams
+            and their users.
           </p>
           <p className="hero-description">
-            Eight years building across fintech, streaming, and enterprise
-            software. From the first data model to the interface in someone’s
-            hands.
+            I’ve built fintech backends, a movie streaming engine, and staff
+            appraisal software for the Nigerian Ports Authority.
           </p>
           <div className="hero-actions">
             <a className="button button-dark" href="#experience">
-              Explore my experience <Arrow />
+              See my experience <Arrow />
             </a>
             <a className="text-link" href={`mailto:${contact.email}`}>
               Get in touch <Arrow diagonal />
             </a>
           </div>
           <p className="hero-location">
-            <span aria-hidden="true">↳</span> Based in Lagos. Building beyond
-            borders.
+            <span aria-hidden="true">↳</span> Lagos, Nigeria. Open to working
+            abroad.
           </p>
         </div>
         <div className="hero-art">
           <SystemIllustration />
           <div className="art-caption">
-            <span>THOUGHTFULLY ENGINEERED</span>
-            <span>01 — END TO END</span>
+            <span>FRONTEND / BACKEND</span>
+            <span>01 / FULL STACK</span>
           </div>
         </div>
       </div>
@@ -158,7 +156,7 @@ function Hero() {
         </p>
         <p>
           <strong>Full-stack</strong>
-          <span>ownership, not just handoffs</span>
+          <span>frontend, backend, and delivery</span>
         </p>
         <a href="#experience" aria-label="Scroll to professional experience">
           <span>Scroll to explore</span>
@@ -180,13 +178,13 @@ function Experience() {
         <SectionLabel number="01">PROFESSIONAL EXPERIENCE</SectionLabel>
         <div className="section-heading">
           <h2 id="experience-heading">
-            Real systems.
+            What I’ve built.
             <br />
-            Real <em>responsibility.</em>
+            <em>Where I’ve worked.</em>
           </h2>
           <p>
-            Production work comes first. These are the teams, products, and
-            people I’ve built for — not just things I’ve put on GitHub.
+            Most of my work is for clients, so the code isn’t public. Here’s
+            what I did and where I did it.
           </p>
         </div>
         <div className="impact-grid">
@@ -198,7 +196,7 @@ function Experience() {
             <div className="impact-number">
               4<span>ports</span>
             </div>
-            <h3>Appraisals. Minus the paperwork.</h3>
+            <h3>No more paper appraisals.</h3>
             <p>
               Replaced paper-based reviews at the Nigerian Ports Authority with
               configurable KPIs, automatic scoring, and a three-stage approval
@@ -218,7 +216,7 @@ function Experience() {
               <span>APEL</span>
               <span className="mini-blocks">▥</span>
             </div>
-            <h3>Beyond the payment screen.</h3>
+            <h3>The backend behind APEL.</h3>
             <p>
               Built and deployed APEL’s backend and admin dashboard: APIs, data
               models, and tools to manage users and transactions.
@@ -245,7 +243,7 @@ function Experience() {
                 <span key={i} />
               ))}
             </div>
-            <h3>From play to playback.</h3>
+            <h3>A streaming engine, from scratch.</h3>
             <p>
               Built Africanstreams’ movie streaming engine from the ground up,
               spanning microservices, GraphQL, CDN delivery, and media
@@ -253,7 +251,7 @@ function Experience() {
             </p>
             <div className="card-bottom">
               <span>Africanstreams / AfroDB</span>
-              <span>2023–24</span>
+              <span>2023-24</span>
             </div>
           </article>
         </div>
@@ -261,13 +259,13 @@ function Experience() {
           <div className="career-intro">
             <p className="eyebrow">THE JOURNEY SO FAR</p>
             <h3>
-              Hands on.
+              The teams
               <br />
-              End to end.
+              I’ve worked with.
             </h3>
             <p>
-              I work across the stack, take ownership of delivery, and leave
-              behind code the next engineer can work with.
+              I’ve worked in-house, remotely, and as a freelancer. In each role,
+              I’ve helped turn requirements into working software.
             </p>
             <a
               className="text-link"
@@ -312,9 +310,8 @@ function Experience() {
           </div>
         </div>
         <p className="work-note">
-          <span aria-hidden="true">↳</span> Most professional work is
-          client-owned. Public repositories below are separate projects, not
-          demos of these systems.
+          <span aria-hidden="true">↳</span> Client work stays with the client.
+          The repositories below are my own projects.
         </p>
       </div>
     </section>
@@ -341,7 +338,7 @@ function ProjectArt({ kind }: { kind: string }) {
             <path d="M12 19v-7a7.5 7.5 0 0 1 15 0v7M19.5 28v6" />
           </svg>
         </div>
-        <span className="art-micro">PRIVATE BY DESIGN</span>
+        <span className="art-micro">ENCRYPTED EXPENSES</span>
       </div>
     );
   if (kind === "fpl")
@@ -355,7 +352,7 @@ function ProjectArt({ kind }: { kind: string }) {
         </div>
         <div className="brief-slip">
           <span>DEADLINE BRIEF</span>
-          <b>Data. Then decisions.</b>
+          <b>Your team. Your picks.</b>
           <i />
           <i />
           <i />
@@ -386,7 +383,7 @@ function ProjectArt({ kind }: { kind: string }) {
           />
         ))}
       </svg>
-      <span className="art-micro">DETERMINISTIC BY NATURE</span>
+      <span className="art-micro">SAME INPUT. SAME IMAGE.</span>
     </div>
   );
 }
@@ -402,14 +399,14 @@ function Projects() {
         <SectionLabel number="02">SELECTED PUBLIC CODE</SectionLabel>
         <div className="section-heading">
           <h2 id="projects-heading">
-            Curiosity,
+            On my
             <br />
-            <em>in code.</em>
+            <em>own time.</em>
           </h2>
           <div>
             <p>
-              A look at how I think outside client work. Public repositories and
-              technical explorations — not finished commercial products.
+              Outside client work, I try things out in code. These are personal
+              projects, not finished products.
             </p>
             <a
               className="text-link"
@@ -447,7 +444,7 @@ function Projects() {
                   target="_blank"
                   rel="noreferrer"
                 >
-                  Explore repository <Arrow diagonal />
+                  View code <Arrow diagonal />
                   <span className="sr-only"> (opens in a new tab)</span>
                 </a>
               </div>
@@ -471,22 +468,22 @@ function About() {
       <div className="about-grid">
         <div>
           <h2 id="about-heading">
-            The whole stack.
+            A bit more
             <br />
-            The bigger <em>picture.</em>
+            <em>about me.</em>
           </h2>
           <p className="about-lead">
-            I like understanding how the pieces fit together — and taking
-            responsibility for the result.
+            I work across the frontend and backend, and I’m comfortable owning a
+            project through to deployment.
           </p>
           <p>
-            That’s taken me from payment integrations and HR platforms to
-            streaming pipelines and government systems. I’m comfortable moving
-            between a React interface, an API, and the data model underneath it.
+            My work has ranged from payroll and performance reviews to media
+            delivery and payment integrations. I care about getting the details
+            right, especially when people rely on the system to do their jobs.
           </p>
           <p>
-            My focus is simple: useful software, thoughtful decisions, and a
-            codebase that makes sense long after the first release.
+            I try to write code that’s straightforward to maintain and make
+            decisions the next developer can follow.
           </p>
           <div className="education">
             <span className="mono">EDUCATION</span>
@@ -513,7 +510,7 @@ function About() {
             </div>
           ))}
           <p className="toolkit-note">
-            The right tool for the problem. Not the other way around.
+            Mostly TypeScript. Whatever the job needs.
           </p>
         </div>
       </div>
@@ -531,15 +528,15 @@ function Contact() {
       <div className="wrap">
         <div className="contact-top">
           <p className="eyebrow">
-            <span className="status-dot" /> OPEN TO THE RIGHT OPPORTUNITY
+            <span className="status-dot" /> OPEN TO ROLES & PROJECTS
           </p>
-          <span className="mono">LAGOS, NIGERIA ↗ EVERYWHERE</span>
+          <span className="mono">LAGOS, NIGERIA</span>
         </div>
         <div className="contact-main">
           <h2 id="contact-heading">
-            Something worth
+            Have something
             <br />
-            <em>building together?</em>
+            <em>in mind?</em>
           </h2>
           <a
             className="contact-arrow"
@@ -588,7 +585,7 @@ export default function App() {
       </main>
       <footer className="site-footer wrap">
         <span>© {new Date().getFullYear()} Obaro Destiny Udurie</span>
-        <span>Built with care. And TypeScript.</span>
+        <span>Thanks for stopping by.</span>
         <a href="#home">Back to top ↑</a>
       </footer>
     </>
