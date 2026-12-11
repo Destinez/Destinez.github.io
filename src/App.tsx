@@ -259,7 +259,7 @@ function Experience() {
           <div className="career-intro">
             <p className="eyebrow">THE JOURNEY SO FAR</p>
             <h3>
-              The teams
+              The teams{" "}
               <br />
               I’ve worked with.
             </h3>
@@ -473,8 +473,8 @@ function About() {
             <em>about me.</em>
           </h2>
           <p className="about-lead">
-            I work across the frontend and backend, and I’m comfortable owning a
-            project through to deployment.
+            I’m {person.fullName}. I work across the frontend and backend,
+            and take projects through to deployment.
           </p>
           <p>
             My work has ranged from payroll and performance reviews to media

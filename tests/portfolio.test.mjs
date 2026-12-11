@@ -11,7 +11,7 @@ const server = await createServer({
 });
 after(() => server.close());
 const { default: App } = await server.ssrLoadModule("/src/App.tsx");
-const { experience, contact } = await server.ssrLoadModule(
+const { experience, contact, person } = await server.ssrLoadModule(
   "/src/data/content.ts",
 );
 const { career, publicWork } = await server.ssrLoadModule(
@@ -21,6 +21,11 @@ const markup = renderToStaticMarkup(createElement(App));
 
 test("public copy does not contain long dashes", () => {
   assert.doesNotMatch(markup.replace(/<[^>]*>/g, ""), /[—–]/);
+});
+
+test("the main content identifies the owner without relying on the footer", () => {
+  const main = markup.split("<main")[1].split("</main>")[0];
+  assert.ok(main.includes(person.fullName));
 });
 
 test("production experience precedes personal projects and includes the complete career", () => {

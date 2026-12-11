@@ -2074,8 +2074,7 @@ h2 {
   .hero-foot,
   .project-art,
   .contact-arrow,
-  .site-footer > a,
-  .site-footer > span:nth-child(2),
+  .site-footer,
   .hero-actions,
   .hero-location {
     display: none;
