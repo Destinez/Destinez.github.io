@@ -410,7 +410,7 @@ function Projects() {
             </p>
             <a
               className="text-link"
-              href={contact.github}
+              href={`${contact.github}?tab=repositories`}
               target="_blank"
               rel="noreferrer"
             >

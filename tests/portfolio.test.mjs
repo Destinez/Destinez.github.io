@@ -63,6 +63,7 @@ test("production experience precedes personal projects and includes the complete
 test("public work is explicitly separated from production and links to code, not unverified demos", () => {
   const projectMarkup = markup.split('id="projects"')[1].split('id="about"')[0];
   assert.ok(projectMarkup.includes("not finished products"));
+  assert.ok(projectMarkup.includes(`href="${contact.github}?tab=repositories"`));
   assert.equal(
     (projectMarkup.match(/class="project-card"/g) ?? []).length,
     publicWork.length,
