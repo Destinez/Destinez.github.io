@@ -258,11 +258,7 @@ function Experience() {
         <div className="career-layout">
           <div className="career-intro">
             <p className="eyebrow">THE JOURNEY SO FAR</p>
-            <h3>
-              The teams{" "}
-              <br />
-              I’ve worked with.
-            </h3>
+            <h3>The teams I’ve worked with.</h3>
             <p>
               I’ve worked in-house, remotely, and as a freelancer. In each role,
               I’ve helped turn requirements into working software.
