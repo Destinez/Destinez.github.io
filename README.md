@@ -1,41 +1,47 @@
 # Obaro Destiny Udurie
 
-Personal portfolio for Obaro Destiny Udurie, a Lagos-based software engineer. It is a short scroll of full-viewport scenes, published with GitHub Pages at [destinez.github.io](https://destinez.github.io/).
+An experience-first portfolio for a Lagos-based senior full-stack engineer, published at [destinez.github.io](https://destinez.github.io/).
 
-## Stack
+## Page structure
 
-- React 19 and TypeScript
-- Vite (`base` is `/`, which a GitHub user site needs)
-- Tailwind CSS
-- Motion for the pinned scroll and kinetic type
-- A canvas hero (filaments and orbits — no extra WebGL library)
+1. Introduction and direct experience/contact links.
+2. Production delivery at NPA, APEL, and Africanstreams, followed by the complete career timeline.
+3. Selected public code, explicitly labelled as explorations rather than finished commercial products.
+4. About, toolkit, education, and contact/relocation information.
 
-All public copy lives in [`src/data/content.ts`](src/data/content.ts). The page reads the three spotlight projects and the short experience lines from that file. The terminal still reads the fuller records.
+The page uses normal document scrolling. Mobile layouts stack without fixed-height scenes or scroll snapping. The mobile navigation is a keyboard-accessible disclosure with Escape support. Reduced-motion preferences disable the entrance animation and smooth scrolling.
 
-On a wide screen with motion enabled, scrolling pins one viewport and scrubs through five scenes: intro, three projects, a company strip, a terminal, and contact. Phones and tablets snap one full-screen scene per swipe. Reduced motion keeps that snap and skips the animation. The terminal still answers `help`, `about`, `projects`, `experience`, `skills`, `contact`, `resume`, and `clear`.
+## Stack and content
 
-## Local development
+- React, TypeScript, Vite, and Tailwind CSS.
+- Locally bundled Outfit, Instrument Serif, and IBM Plex Mono fonts.
+- Lightweight SVG/CSS illustrations; no canvas or animation runtime.
+- `src/data/content.ts`: original CV/profile facts, dates, and contact details.
+- `src/data/portfolio.ts`: concise career summaries, toolkit, and curated public repositories.
+- `src/App.tsx`: page sections and mobile navigation.
+- `src/index.css`: layout, responsive styles, reduced-motion and print styles.
 
-```bash
-npm install
+Keep client work separate from public repositories. Do not describe an experimental project as a production deployment or add unverified live-demo links. Client code remains private; do not add a phone number.
+
+## Development
+
+Use Node.js 22, matching CI. No pre-commit hooks are configured.
+
+```sh
+npm ci
 npm run dev
 ```
 
-Typecheck and production build:
-
-```bash
+```sh
+npm test
 npm run build
 npm run preview
 ```
 
-`npm run build` runs `tsc --noEmit`, then writes the static site to `dist/`.
+Tests render the actual React page and check career coverage, experience priority, honest project labels, navigation targets, and contact/external links. The production build includes TypeScript checking and writes static files to `dist/`.
 
 ## Deploy
 
-Pushing to `main` runs [`.github/workflows/deploy.yml`](.github/workflows/deploy.yml). The workflow installs dependencies, builds, and deploys `dist/` with `actions/configure-pages`, `actions/upload-pages-artifact`, and `actions/deploy-pages`.
+Pull requests run tests and a production build. Merging to `main` runs `.github/workflows/deploy.yml`, which builds, tests, and deploys `dist/` to GitHub Pages. Opening a PR does not deploy it.
 
-In the repository settings, set **Pages → Build and deployment → Source** to **GitHub Actions**. This repository is the user site (`Destinez.github.io`), so the site is served at `https://destinez.github.io/` and the Vite base stays `/`.
-
-## Contact on the site
-
-Email, GitHub, and LinkedIn only.
+Pages settings must use **Build and deployment → Source → GitHub Actions**. This is a GitHub user site, so Vite’s base is `/`.

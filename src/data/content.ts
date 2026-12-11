@@ -6,16 +6,14 @@ import type {
   Contact,
   EducationItem,
   ExperienceRole,
-  ExperienceStripItem,
   HeroContent,
-  PageProject,
   Person,
   Project,
   SkillGroup,
 } from "./types";
 
 /**
- * Site copy. Edit this file — the page reads it from here.
+ * Site copy. Edit this file - the page reads it from here.
  * Facts are from the CV and the public GitHub profile. Do not add a phone number.
  */
 
@@ -42,13 +40,13 @@ export const person = {
 
 export const hero = {
   name: person.fullName,
-  role: "Software Engineer — Full Stack",
+  role: "Software Engineer - Full Stack",
   preferredTaglineIndex: 0,
   taglineOptions: [
     preferredTagline,
     "I design and ship the work that has to hold: payment APIs, streaming pipelines, and the systems government and HR teams actually run on.",
-    "Lagos-based senior full-stack engineer. TypeScript, React, and Node — from a four-port federal appraisal platform to a streaming engine built for Africa.",
-    "End-to-end, no hand-holding. Backends, data models, and interfaces that other developers can maintain — and that actually ship.",
+    "Lagos-based senior full-stack engineer. TypeScript, React, and Node - from a four-port federal appraisal platform to a streaming engine built for Africa.",
+    "End-to-end, no hand-holding. Backends, data models, and interfaces that other developers can maintain - and that actually ship.",
     "Building production software at the intersection of fintech, streaming, and civic systems. Open to visa-sponsored roles.",
     "Senior Full Stack Engineer · Lagos · Open to relocation.",
   ],
@@ -59,12 +57,12 @@ export const hero = {
 
 export const about = {
   thirdPerson: [
-    "Obaro Destiny Udurie is a full-stack software engineer based in Lagos, Nigeria, with eight years of experience across fintech, media streaming, and enterprise software. He builds and ships production systems end to end — APIs, data models, and the interfaces people actually use — and is currently doing freelance and contract work after in-house roles in streaming, HR tech, and government systems.",
+    "Obaro Destiny Udurie is a full-stack software engineer based in Lagos, Nigeria, with eight years of experience across fintech, media streaming, and enterprise software. He builds and ships production systems end to end - APIs, data models, and the interfaces people actually use - and is currently doing freelance and contract work after in-house roles in streaming, HR tech, and government systems.",
     "His recent professional work includes the backend and admin dashboard for APEL, a Nigerian fintech product at apel.com.ng; the movie streaming engine at Africanstreams (AfroDB); SwitchHRM, an HR management product; a performance appraisal system deployed across all four Nigerian Ports Authority ports; and forms-management software for the Edo State Ministry of Health. On GitHub he publishes full-stack TypeScript work covering API design, relational data modelling, auth, confidential computing, and LLM-backed tools.",
-    "He works well without hand-holding, writes code other developers can maintain, and cares about what actually ships. He holds a BSc in Computer Science from the Federal University of Petroleum Resources, Effurun (2015–2019), and is open to relocation and visa-sponsored roles.",
+    "He works well without hand-holding, writes code other developers can maintain, and cares about what actually ships. He holds a BSc in Computer Science from the Federal University of Petroleum Resources, Effurun (2015-2019), and is open to relocation and visa-sponsored roles.",
   ],
   firstPerson: [
-    "I'm a full-stack engineer based in Lagos, with eight years across fintech, media streaming, and enterprise software. I've shipped production systems end to end — from payment integrations and HR platforms to a streaming engine serving users across Africa.",
+    "I'm a full-stack engineer based in Lagos, with eight years across fintech, media streaming, and enterprise software. I've shipped production systems end to end - from payment integrations and HR platforms to a streaming engine serving users across Africa.",
     "Recently I've built the backend and admin dashboard for APEL (apel.com.ng), the streaming engine at Africanstreams (AfroDB), SwitchHRM, a performance appraisal system now running across all four NPA ports, and forms-management software for the Edo State Ministry of Health. My public GitHub work is full-stack TypeScript: APIs, relational data models, auth, confidential computing, and LLM-backed tools.",
     "I work well without hand-holding, write code other developers can maintain, and care about what actually ships.",
   ],
@@ -79,7 +77,7 @@ export const experience: readonly ExperienceRole[] = [
     start: "2025-01",
     end: null,
     current: true,
-    periodLabel: "Jan 2025 – Present",
+    periodLabel: "Jan 2025 - Present",
     highlights: [
       "Built and deployed the backend and admin dashboard for APEL (apel.com.ng), a Nigerian fintech mobile app, covering APIs, data models, and the admin interface used to manage users and transactions.",
       "Developed a forms management software for the Edo State Government Ministry of Health, handling multi-step digital form workflows and data collection across health facilities.",
@@ -94,7 +92,7 @@ export const experience: readonly ExperienceRole[] = [
     start: "2023-11",
     end: "2024-12",
     current: false,
-    periodLabel: "Nov 2023 – Dec 2024",
+    periodLabel: "Nov 2023 - Dec 2024",
     highlights: [
       "Built the movie streaming engine from the ground up, structuring the backend as microservices (user auth, content delivery, billing) and exposing a GraphQL API layer to the React frontend.",
       "Set up CDN delivery and media transcoding pipelines, and profiled the app to cut buffering rates noticeably for users on slower connections.",
@@ -109,7 +107,7 @@ export const experience: readonly ExperienceRole[] = [
     start: "2022-05",
     end: "2023-11",
     current: false,
-    periodLabel: "May 2022 – Nov 2023",
+    periodLabel: "May 2022 - Nov 2023",
     highlights: [
       "Led frontend development of SwitchHRM, the company's flagship HR management product, building the employee records, leave, payroll, and performance review modules in React and Laravel.",
       "Set up Playwright end-to-end tests covering SwitchHRM's core HR workflows, and built the UI for a Cisco NetAcad student platform wired to backend APIs through the admin panel.",
@@ -124,7 +122,7 @@ export const experience: readonly ExperienceRole[] = [
     start: "2023-02",
     end: "2023-05",
     current: false,
-    periodLabel: "Feb 2023 – May 2023",
+    periodLabel: "Feb 2023 - May 2023",
     highlights: [
       "Built a performance appraisal system deployed across all four NPA ports in Nigeria, replacing a manual paper-based process.",
       "The KPI module let managers define their own metrics and formulas, with scores calculated automatically and a three-stage review workflow covering self-assessment, line manager review, and final approval.",
@@ -156,7 +154,7 @@ export const experience: readonly ExperienceRole[] = [
     start: "2022-01",
     end: "2022-05",
     current: false,
-    periodLabel: "Jan 2022 – May 2022",
+    periodLabel: "Jan 2022 - May 2022",
     highlights: [
       "Built the company website in Laravel and Vanilla JS, and created event landing pages with Paystack, Flutterwave, and Skrill payment integration.",
       "Worked with the in-house designer to implement layouts correctly across all screen sizes.",
@@ -170,7 +168,7 @@ export const experience: readonly ExperienceRole[] = [
     start: "2018-07",
     end: "2020-01",
     current: false,
-    periodLabel: "Jul 2018 – Jan 2020",
+    periodLabel: "Jul 2018 - Jan 2020",
     highlights: [
       "Built client-facing interfaces across multiple projects and led a small team to develop a Health Symptom Checker app showcased at PTI.",
       "Built facial recognition systems using Python, OpenCV, and TensorFlow, training and deploying models for real-time identity verification.",
@@ -322,7 +320,7 @@ export const projects: readonly Project[] = [
     name: "FPL Deadline Brief",
     repoName: "fpl-briefing-A2MCP",
     oneLiner:
-      "A Dockerised TypeScript/Express API that turns a Fantasy Premier League team ID into transfer, captain, and rotation advice — deterministic engines plus Claude for the write-up, with pay-per-call endpoints.",
+      "A Dockerised TypeScript/Express API that turns a Fantasy Premier League team ID into transfer, captain, and rotation advice - deterministic engines plus Claude for the write-up, with pay-per-call endpoints.",
     description:
       "Four Express endpoints behind optional OKX x402 payments. Deterministic squad, transfer, captain, and rotation-risk engines; Claude Haiku writes the briefing and falls back to a deterministic summary if the API key is missing. Shipped as a Docker image, with smoke tests and a production startup check that refuses SKIP_PAYMENTS.",
     stack: ["TypeScript", "Node.js 20+", "Express 5", "Anthropic Claude SDK", "OKX x402", "Docker"],
@@ -358,7 +356,7 @@ export const projects: readonly Project[] = [
     lastUpdatedLagos: "8 Oct 2026, 03:54 Africa/Lagos",
     license: "MIT",
     caveats: [
-      "Experimental and paper trading only — real order execution is not implemented.",
+      "Experimental and paper trading only - real order execution is not implemented.",
       "Market-resolution tracking is unfinished, so win rate and P&L stay at zero until that is built.",
       "Not financial advice.",
     ],
@@ -369,7 +367,7 @@ export const projects: readonly Project[] = [
     id: "paybox-dashboard",
     name: "Paybox Dashboard",
     oneLiner:
-      "A responsive fintech wallet dashboard UI — balances, inflows, and transaction charts in Naira — built with React, Redux Toolkit, Material UI, and Chart.js.",
+      "A responsive fintech wallet dashboard UI - balances, inflows, and transaction charts in Naira - built with React, Redux Toolkit, Material UI, and Chart.js.",
     description:
       "Front-end only; figures are static sample data in Naira. Includes a hideable wallet balance, summary cards, a Chart.js doughnut comparison, collapsible sidebar, and notifications navbar.",
     stack: [
@@ -405,7 +403,7 @@ export const projects: readonly Project[] = [
     language: "JavaScript",
     lastUpdatedLagos: "8 Oct 2026, 03:55 Africa/Lagos",
     license: "MIT",
-    label: "Take-home assessment — not a production product",
+    label: "Take-home assessment - not a production product",
     featuredReason: "Included as craft (Figma accuracy, API state), clearly labelled as a take-home.",
   },
 ];
@@ -416,9 +414,9 @@ export const caseStudies: readonly CaseStudy[] = [
     name: "APEL",
     company: "APEL",
     role: "Software Engineer (Freelance)",
-    periodLabel: "Jan 2025 – Present",
+    periodLabel: "Jan 2025 - Present",
     oneLiner:
-      "Backend and admin dashboard for a Nigerian fintech mobile app — APIs, data models, and the interface used to manage users and transactions.",
+      "Backend and admin dashboard for a Nigerian fintech mobile app - APIs, data models, and the interface used to manage users and transactions.",
     summary:
       "Built and deployed the backend and admin dashboard for APEL, a Nigerian fintech mobile app, covering APIs, data models, and the admin interface used to manage users and transactions.",
     liveUrl: "https://apel.com.ng",
@@ -432,9 +430,9 @@ export const caseStudies: readonly CaseStudy[] = [
     name: "Africanstreams / AfroDB",
     company: "Africanstreams (AfroDB)",
     role: "Full Stack Developer",
-    periodLabel: "Nov 2023 – Dec 2024",
+    periodLabel: "Nov 2023 - Dec 2024",
     oneLiner:
-      "A movie streaming engine built from the ground up — microservices, GraphQL, React, CDN delivery, and transcoding.",
+      "A movie streaming engine built from the ground up - microservices, GraphQL, React, CDN delivery, and transcoding.",
     summary:
       "Built the movie streaming engine from the ground up, structuring the backend as microservices (user auth, content delivery, billing) and exposing a GraphQL API layer to the React frontend. Set up CDN delivery and media transcoding pipelines, and profiled the app to cut buffering rates noticeably for users on slower connections. Covered both the React frontend and Node/Express backend.",
     stack: ["React", "Node.js", "Express", "GraphQL", "CDN", "media transcoding"],
@@ -448,9 +446,9 @@ export const caseStudies: readonly CaseStudy[] = [
     name: "SwitchHRM",
     company: "Digital Switch Concept",
     role: "Software Engineer",
-    periodLabel: "May 2022 – Nov 2023",
+    periodLabel: "May 2022 - Nov 2023",
     oneLiner:
-      "Led frontend development of a flagship HR platform — employee records, leave, payroll, and performance reviews — with Playwright coverage of core workflows.",
+      "Led frontend development of a flagship HR platform - employee records, leave, payroll, and performance reviews - with Playwright coverage of core workflows.",
     summary:
       "Led frontend development of SwitchHRM, the company's flagship HR management product, building the employee records, leave, payroll, and performance review modules in React and Laravel, and set up Playwright end-to-end tests covering core HR workflows.",
     relatedDelivery: [
@@ -470,7 +468,7 @@ export const caseStudies: readonly CaseStudy[] = [
     productNameSource: "public LinkedIn post, 2 Jun 2023",
     company: "Nigerian Ports Authority (NPA)",
     role: "Software Developer (Contract)",
-    periodLabel: "Feb 2023 – May 2023",
+    periodLabel: "Feb 2023 - May 2023",
     oneLiner:
       "A performance appraisal system deployed across all four NPA ports, replacing a paper-based process, with configurable KPIs and a three-stage review workflow.",
     summary:
@@ -502,7 +500,7 @@ export const caseStudies: readonly CaseStudy[] = [
     name: "Edo State Ministry of Health forms management",
     company: "Edo State Government Ministry of Health",
     role: "Software Engineer (Freelance)",
-    periodLabel: "Jan 2025 – Present",
+    periodLabel: "Jan 2025 - Present",
     oneLiner:
       "Multi-step digital form workflows and data collection across health facilities for the Edo State Ministry of Health.",
     summary:
@@ -519,7 +517,7 @@ export const education = [
     degree: "Bachelor of Science, Computer Science",
     institution: "Federal University of Petroleum Resources, Effurun",
     abbreviation: "FUPRE",
-    periodLabel: "2015 – 2019",
+    periodLabel: "2015 - 2019",
   },
 ] as const satisfies readonly EducationItem[];
 
@@ -551,67 +549,8 @@ export const contact = {
 } as const satisfies Contact;
 
 export const seo = {
-  title: "Obaro Destiny Udurie — Software Engineer, Full Stack",
+  title: "Obaro Destiny Udurie - Senior Full Stack Engineer",
   description: preferredTagline,
   url: "https://destinez.github.io/",
   image: "https://destinez.github.io/og.png",
 } as const;
-
-export const navItems = [
-  { id: "hero", label: "Intro" },
-  { id: "work", label: "Work" },
-  { id: "path", label: "Path" },
-  { id: "terminal", label: "Shell" },
-  { id: "contact", label: "Contact" },
-] as const;
-
-export const pageHeroLine =
-  "Full-stack engineer. Eight years across fintech, media streaming, and enterprise software.";
-
-const veilProject = projects.find((item) => item.id === "veil");
-const payboxProject = projects.find((item) => item.id === "paybox-dashboard");
-
-/** The three cards on the page. Other repos stay in `projects` for the terminal. */
-export const pageProjects: readonly PageProject[] = [
-  {
-    id: "veil",
-    name: "Veil",
-    oneLiner: "Confidential group expenses. Balances stay encrypted.",
-    status: null,
-    repoUrl: veilProject?.repoUrl ?? null,
-    liveUrl: veilProject?.liveUrl ?? null,
-    chips: ["TypeScript", "React", "FHEVM", "Solidity"],
-  },
-  {
-    id: "opencivic",
-    name: "OpenCivic NG",
-    oneLiner:
-      "Nigerian civic-tech: polling-unit lookup, election info, and result tracking, with roles and an audit log.",
-    status: "In development",
-    repoUrl: null,
-    liveUrl: null,
-    chips: [],
-  },
-  {
-    id: "paybox-payments",
-    name: "Paybox Payments",
-    oneLiner:
-      "Being rebuilt as a Paystack test-mode payments dashboard, with webhooks, retries, and idempotency.",
-    status: "In development",
-    repoUrl: payboxProject?.repoUrl ?? null,
-    liveUrl: null,
-    chips: ["Paystack", "Webhooks", "Idempotency"],
-  },
-];
-
-/** One public line per employer. Fuller notes stay on the terminal. */
-export const experienceStrip: readonly ExperienceStripItem[] = [
-  { id: "apel", company: "APEL", line: "Fintech backend and admin dashboard." },
-  { id: "africanstreams", company: "Africanstreams / AfroDB", line: "Movie streaming engine, full stack." },
-  { id: "digital-switch", company: "Digital Switch Concept", line: "SwitchHRM, the company’s HR product." },
-  { id: "npa", company: "Nigerian Ports Authority", line: "Performance appraisal across the four ports." },
-  { id: "edo", company: "Edo State Ministry of Health", line: "Digital forms for health facilities." },
-  { id: "unites", company: "UNITeS Integrated", line: "Company site and payment landing pages." },
-];
-
-export const coreSkills = skills.filter((group) => group.group !== "Project-only chips");
