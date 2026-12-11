@@ -1596,6 +1596,8 @@ h2 {
     top: 69px;
     left: 0;
     right: 0;
+    max-height: calc(100dvh - 69px);
+    overflow-y: auto;
     background: var(--paper);
     border-bottom: 1px solid var(--line);
     padding: 15px 20px 25px;
